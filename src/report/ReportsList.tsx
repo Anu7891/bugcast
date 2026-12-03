@@ -26,7 +26,7 @@ export function ReportsList() {
         <div className="rounded-md border border-dashed border-line px-6 py-14 text-center">
           <p className="font-medium">No reports yet</p>
           <p className="mt-1 text-sm text-ink-soft">
-            <a href="#/scan" className="text-signal-dark underline underline-offset-4">Scan a website</a>, or open the <a href="#/" className="text-signal-dark underline underline-offset-4">demo shop</a>, break something and press Report bug.
+            <a href="#/scan" className="text-primary underline underline-offset-4">Scan a website</a>, or open the <a href="#/" className="text-primary underline underline-offset-4">demo shop</a>, break something and press Report bug.
           </p>
         </div>
       ) : (

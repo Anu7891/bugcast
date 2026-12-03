@@ -1,29 +1,31 @@
-@import '@fontsource/ibm-plex-sans/400.css';
-@import '@fontsource/ibm-plex-sans/500.css';
-@import '@fontsource/ibm-plex-sans/600.css';
-@import '@fontsource/ibm-plex-mono/400.css';
-@import '@fontsource/ibm-plex-mono/500.css';
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  /* System fonts: Segoe UI on Windows, San Francisco on macOS, Roboto on Android. */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 
-  /* Paper and ink: warm neutrals instead of cold greys. */
-  --color-paper: #f7f4ee;
-  --color-paper-dim: #efe9df;
-  --color-line: #ddd5c7;
-  --color-ink: #1c1a17;
-  --color-ink-soft: #5c564c;
-  --color-ink-faint: #8a8275;
+  /* Neutral greys. */
+  --color-paper: #f9fafb;
+  --color-paper-dim: #f3f4f6;
+  --color-line: #e5e7eb;
+  --color-ink: #111827;
+  --color-ink-soft: #4b5563;
+  --color-ink-faint: #6b7280;
 
-  /* One signal colour, used only for bugs, errors and the main action. */
-  --color-signal: #d4471f;
-  --color-signal-dark: #b53a17;
-  --color-signal-wash: #fbe9e2;
+  /* Primary: buttons, links, focus. */
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-wash: #eff6ff;
 
-  --color-ok: #2f6b3a;
-  --color-warn: #9a6a00;
+  /* Signal: errors and bugs only. */
+  --color-signal: #dc2626;
+  --color-signal-dark: #b91c1c;
+  --color-signal-wash: #fef2f2;
+
+  --color-ok: #15803d;
+  --color-warn: #b45309;
+  --color-warn-wash: #fef3c7;
 }
 
 html {
@@ -37,15 +39,11 @@ body {
   font-family: var(--font-sans);
 }
 
-::selection {
-  background: var(--color-signal-wash);
-}
-
 :focus-visible {
-  outline: 2px solid var(--color-signal);
+  outline: 2px solid var(--color-primary);
   outline-offset: 2px;
 }
 
 dialog::backdrop {
-  background: rgb(28 26 23 / 0.45);
+  background: rgb(17 24 39 / 0.5);
 }

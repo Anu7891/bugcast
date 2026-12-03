@@ -7,7 +7,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <header className="border-b border-line">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
           <a href="#/reports" className="flex items-center gap-2 text-[15px] font-semibold tracking-tight">
-            <span className="grid size-6 place-items-center rounded bg-ink font-mono text-xs text-signal">bc</span>
+            <span className="grid size-6 place-items-center rounded bg-primary font-mono text-xs font-semibold text-white">bc</span>
             BugCast
           </a>
           <nav className="flex gap-5 text-sm text-ink-soft">

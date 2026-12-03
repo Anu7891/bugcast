@@ -50,13 +50,13 @@ export function BugCastWidget() {
           onClick={open}
           disabled={stage.name === 'capturing'}
           title="Report a bug (Alt + B)"
-          className="group flex items-center gap-3 rounded-md border border-ink bg-ink py-2.5 pr-3 pl-3.5 text-sm text-paper shadow-[0_6px_20px_-6px_rgb(28_26_23/0.5)] transition-transform hover:-translate-y-0.5 disabled:translate-y-0 disabled:cursor-progress"
+          className="group flex items-center gap-3 rounded-md border border-ink bg-ink py-2.5 pr-3 pl-3.5 text-sm text-paper shadow-lg shadow-gray-900/25 transition-transform hover:-translate-y-0.5 disabled:translate-y-0 disabled:cursor-progress"
         >
           <BugGlyph />
           <span className="font-medium">{stage.name === 'capturing' ? 'Capturing page…' : 'Report bug'}</span>
           {stage.name === 'idle' &&
             (summary.errors > 0 ? (
-              <span className="flex items-center gap-1.5 border-l border-paper/20 pl-3 font-mono text-xs text-[#ff9b7a]">
+              <span className="flex items-center gap-1.5 border-l border-paper/20 pl-3 font-mono text-xs text-red-300">
                 <span className="size-1.5 rounded-full bg-signal" aria-hidden />
                 {summary.errors} {summary.errors === 1 ? 'error' : 'errors'}
               </span>
@@ -135,7 +135,7 @@ function ReportDialog({ stage, summary, onClose, onSent }: DialogProps) {
       ref={dialogRef}
       aria-labelledby={headingId}
       onCancel={onClose}
-      className="m-auto max-h-[calc(100vh-2rem)] w-[min(34rem,calc(100vw-1.5rem))] overflow-y-auto rounded-lg border border-line bg-paper p-0 text-ink shadow-[0_24px_60px_-12px_rgb(28_26_23/0.45)]"
+      className="m-auto max-h-[calc(100vh-2rem)] w-[min(34rem,calc(100vw-1.5rem))] overflow-y-auto rounded-lg border border-line bg-white p-0 text-ink shadow-2xl"
     >
       <header className="flex items-start justify-between gap-4 border-b border-line px-6 pt-5 pb-4">
         <div>
@@ -195,7 +195,7 @@ function ReportDialog({ stage, summary, onClose, onSent }: DialogProps) {
                 {SEVERITIES.map((s) => (
                   <label
                     key={s.value}
-                    className="cursor-pointer rounded-md border border-line bg-white/60 px-3 py-2 transition-colors hover:border-ink-faint has-checked:border-ink has-checked:bg-ink has-checked:text-paper has-focus-visible:outline-2 has-focus-visible:outline-signal"
+                    className="cursor-pointer rounded-md border border-line bg-white px-3 py-2 transition-colors hover:border-ink-faint has-checked:border-primary has-checked:bg-primary-wash has-checked:text-primary-dark has-focus-visible:outline-2 has-focus-visible:outline-primary"
                   >
                     <input
                       type="radio"
@@ -235,7 +235,7 @@ function ReportDialog({ stage, summary, onClose, onSent }: DialogProps) {
               <button
                 type="submit"
                 disabled={submitting || !title.trim()}
-                className="rounded-md bg-signal px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-signal-dark disabled:cursor-not-allowed disabled:opacity-50"
+                className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {submitting ? 'Saving…' : 'Send report'}
               </button>
@@ -275,7 +275,7 @@ function Attachments({
               className={`h-20 w-28 rounded border border-line object-cover object-top transition-opacity ${includeScreenshot ? '' : 'opacity-30 grayscale'}`}
             />
             <span className="mt-1.5 flex items-center gap-1.5 text-xs text-ink-soft">
-              <input type="checkbox" checked={includeScreenshot} onChange={(e) => onToggleScreenshot(e.target.checked)} className="accent-ink" />
+              <input type="checkbox" checked={includeScreenshot} onChange={(e) => onToggleScreenshot(e.target.checked)} className="accent-primary" />
               Screenshot
             </span>
           </label>
@@ -335,7 +335,7 @@ function SentView({ report, onClose }: { report: BugReport; onClose: () => void 
         <button type="button" onClick={onClose} className="rounded-md px-4 py-2 text-sm font-medium text-ink-soft hover:bg-paper-dim hover:text-ink">
           Back to the page
         </button>
-        <a href={`#/report/${report.id}`} onClick={onClose} className="rounded-md bg-signal px-4 py-2 text-sm font-medium text-white hover:bg-signal-dark">
+        <a href={`#/report/${report.id}`} onClick={onClose} className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-primary-dark">
           Open report
         </a>
       </div>
@@ -362,7 +362,7 @@ function BugGlyph() {
   return (
     <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden className="text-signal">
       <ellipse cx="8" cy="9.5" rx="3.6" ry="4.5" fill="currentColor" />
-      <path d="M8 5v9" stroke="#1c1a17" strokeWidth="1" />
+      <path d="M8 5v9" stroke="#111827" strokeWidth="1" />
       <path d="M5.5 4.2L4 2.5M10.5 4.2L12 2.5M4.4 8H2M11.6 8H14M4.6 11.5l-2 1.2M11.4 11.5l2 1.2" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
     </svg>
   );

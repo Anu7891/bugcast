@@ -10,7 +10,7 @@ export function PlantArt({ leaf, tone }: { leaf: string; tone: string }) {
       <>
         {stem}
         <path d="M50 54c-22-2-30-20-22-34 8 4 18 6 22 18 4-12 14-14 22-18 8 14 0 32-22 34z" fill={tone} />
-        <path d="M50 54V24M42 34l8 8M58 34l-8 8M38 44l12 4M62 44l-12 4" stroke="#f7f4ee" strokeWidth="1.6" strokeLinecap="round" />
+        <path d="M50 54V24M42 34l8 8M58 34l-8 8M38 44l12 4M62 44l-12 4" stroke="#ffffff" strokeWidth="1.6" strokeLinecap="round" />
       </>
     ),
     heart: (

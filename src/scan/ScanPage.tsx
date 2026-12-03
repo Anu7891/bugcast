@@ -107,7 +107,7 @@ export function ScanPage() {
               </pre>
               <p className="mt-3 text-sm text-ink-soft">
                 Then open <span className="font-mono">localhost:5173/#/scan</span>. Needs Node 20+ and Google Chrome. Meanwhile, try the{' '}
-                <a href="#/" className="text-signal-dark underline underline-offset-4">
+                <a href="#/" className="text-primary underline underline-offset-4">
                   demo shop
                 </a>{' '}
                 and its Report bug button.
@@ -130,19 +130,19 @@ export function ScanPage() {
                   value={url}
                   onChange={(e) => setUrl(e.target.value)}
                   placeholder="yourstore.com"
-                  className="min-w-0 flex-1 rounded-md border border-line bg-white px-3 py-2.5 font-mono text-sm outline-none focus:border-ink disabled:opacity-60"
+                  className="min-w-0 flex-1 rounded-md border border-line bg-white px-3 py-2.5 font-mono text-sm outline-none focus:border-primary disabled:opacity-60"
                 />
                 <button
                   type="submit"
                   disabled={running || !permitted || !url.trim()}
-                  className="rounded-md bg-signal px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-signal-dark disabled:cursor-not-allowed disabled:opacity-50"
+                  className="rounded-md bg-primary px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   {running ? 'Scanning…' : 'Scan site'}
                 </button>
               </div>
             </div>
             <label className="flex items-start gap-2 text-sm text-ink-soft">
-              <input type="checkbox" checked={permitted} disabled={running} onChange={(e) => setPermitted(e.target.checked)} className="mt-0.5 accent-ink" />
+              <input type="checkbox" checked={permitted} disabled={running} onChange={(e) => setPermitted(e.target.checked)} className="mt-0.5 accent-primary" />
               <span>
                 I understand BugCast will browse this site like a shopper: it reads a few pages, searches, and adds one item to a cart. It never places orders or
                 enters personal details. Scan sites you own or are allowed to test.
@@ -161,7 +161,7 @@ export function ScanPage() {
                   const current = running && i === steps.length - 1;
                   return (
                     <li key={i} className={`flex gap-2 ${current ? 'text-ink' : 'text-ink-faint'}`}>
-                      <span aria-hidden className={current ? 'animate-pulse text-signal' : 'text-ok'}>
+                      <span aria-hidden className={current ? 'animate-pulse text-primary' : 'text-ok'}>
                         {current ? '●' : '✓'}
                       </span>
                       {s}

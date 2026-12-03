@@ -48,7 +48,7 @@ The scanner uses the Chrome already installed on your machine (through `playwrig
 
 ## Tech
 
-React 19, TypeScript (strict), Vite 6, Tailwind CSS 4, IndexedDB, Playwright (`playwright-core`), axe-core. No UI kit: the design (warm paper and ink palette, one signal colour, IBM Plex) is hand-built.
+React 19, TypeScript (strict), Vite 6, Tailwind CSS 4, IndexedDB, Playwright (`playwright-core`), axe-core. No UI kit; system fonts, neutral greys, blue for actions and red reserved for errors.
 
 ## Project layout
 

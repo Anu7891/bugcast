@@ -16,7 +16,7 @@ export const SCAN_SEVERITY_LABEL: Record<Severity, string> = {
 
 export const SEVERITY_CLASS: Record<Severity, string> = {
   low: 'bg-paper-dim text-ink-soft',
-  medium: 'bg-[#f6ecd2] text-warn',
+  medium: 'bg-warn-wash text-warn',
   high: 'bg-signal-wash text-signal-dark',
   critical: 'bg-signal text-white',
 };

@@ -27,7 +27,7 @@ export function ReportPage({ id }: { id: string }) {
       <Shell>
         <div className="rounded-md border border-dashed border-line px-6 py-14 text-center">
           <p className="font-medium">Report not found</p>
-          <p className="mt-1 text-sm text-ink-soft">Reports are stored in the browser that created them. <a href="#/reports" className="text-signal-dark underline underline-offset-4">See saved reports</a></p>
+          <p className="mt-1 text-sm text-ink-soft">Reports are stored in the browser that created them. <a href="#/reports" className="text-primary underline underline-offset-4">See saved reports</a></p>
         </div>
       </Shell>
     );
@@ -80,7 +80,7 @@ export function ReportPage({ id }: { id: string }) {
                 aria-selected={tab === t.id}
                 aria-controls={`panel-${t.id}`}
                 onClick={() => setTab(t.id)}
-                className={`-mb-px flex items-center gap-2 border-b-2 px-3 py-2 text-sm transition-colors ${tab === t.id ? 'border-ink font-medium text-ink' : 'border-transparent text-ink-soft hover:text-ink'}`}
+                className={`-mb-px flex items-center gap-2 border-b-2 px-3 py-2 text-sm transition-colors ${tab === t.id ? 'border-primary font-medium text-ink' : 'border-transparent text-ink-soft hover:text-ink'}`}
               >
                 {t.label}
                 {t.count !== undefined && (
@@ -164,7 +164,7 @@ function EventRow({ event: e, reportedAt }: { event: BugCastEvent; reportedAt: n
     case 'console':
       tag = e.level;
       if (e.level === 'error') { tone = 'text-signal'; rowTone = 'bg-signal-wash/50'; }
-      else if (e.level === 'warn') { tone = 'text-warn'; rowTone = 'bg-[#f6ecd2]/50'; }
+      else if (e.level === 'warn') { tone = 'text-warn'; rowTone = 'bg-warn-wash/50'; }
       body = <span className="break-all whitespace-pre-wrap">{e.message}</span>;
       break;
     case 'error':

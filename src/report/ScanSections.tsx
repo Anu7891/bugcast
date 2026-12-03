@@ -29,7 +29,7 @@ export function FindingsList({ findings }: { findings: Finding[] }) {
             type="button"
             aria-pressed={filter === c}
             onClick={() => setFilter(c)}
-            className={`rounded border px-2.5 py-1 text-xs transition-colors ${filter === c ? 'border-ink bg-ink text-paper' : 'border-line text-ink-soft hover:border-ink-faint hover:text-ink'}`}
+            className={`rounded border px-2.5 py-1 text-xs transition-colors ${filter === c ? 'border-primary bg-primary text-white' : 'border-line text-ink-soft hover:border-ink-faint hover:text-ink'}`}
           >
             {c === 'all' ? `All ${findings.length}` : `${CATEGORY_LABEL[c]} ${findings.filter((f) => f.category === c).length}`}
           </button>

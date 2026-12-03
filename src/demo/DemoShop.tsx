@@ -97,12 +97,12 @@ export function DemoShop() {
   };
 
   return (
-    <div className="min-h-screen bg-[#fbf9f4]">
+    <div className="min-h-screen bg-white">
       <DemoBanner />
 
       <header className="border-b border-line">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
-          <a href="#/" className="font-serif text-2xl tracking-tight text-[#2f4a33] italic" style={{ fontFamily: 'Georgia, serif' }}>
+          <a href="#/" className="text-xl font-bold tracking-tight text-[#2f4a33]">
             Fernwood
           </a>
           <nav className="flex items-center gap-6 text-sm text-ink-soft">
@@ -121,7 +121,7 @@ export function DemoShop() {
         <section aria-labelledby="shop-heading">
           <div className="mb-6 flex items-end justify-between">
             <div>
-              <h1 id="shop-heading" className="text-3xl tracking-tight text-[#2f4a33]" style={{ fontFamily: 'Georgia, serif' }}>
+              <h1 id="shop-heading" className="text-2xl font-semibold tracking-tight text-gray-900">
                 Indoor plants
               </h1>
               <p className="mt-1 text-sm text-ink-soft">Potted, delivered, and easy to keep alive.</p>
@@ -139,7 +139,7 @@ export function DemoShop() {
             <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3">
               {products.map((p) => (
                 <li key={p.id} className="group">
-                  <div className="aspect-square overflow-hidden rounded-md bg-[#efe9dc] p-6 transition-colors group-hover:bg-[#e8e0cf]">
+                  <div className="aspect-square overflow-hidden rounded-md bg-[#f1f5f2] p-6 transition-colors group-hover:bg-[#e6eee8]">
                     <PlantArt leaf={p.leaf} tone={p.tone} />
                   </div>
                   <div className="mt-3 flex items-start justify-between gap-2">
@@ -251,7 +251,7 @@ function DemoBanner() {
     <div data-bugcast-ignore className="bg-ink text-paper">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-5 py-2.5 text-sm">
         <span className="font-medium">
-          <span className="text-signal">BugCast</span> demo
+          <span className="text-blue-300">BugCast</span> demo
         </span>
         <span className="text-paper/70">
           This shop has a few planted bugs. Try a coupon code, add the String of Pearls, or check out, then press <b className="font-medium text-paper">Report bug</b>.

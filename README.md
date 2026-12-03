@@ -5,7 +5,7 @@ Bug reports that explain themselves. BugCast has two halves:
 1. **A drop-in reporter.** A small SDK records what happened in the page (console output, network requests, clicks, form changes, uncaught errors) and a “Report bug” button turns that into a report with a screenshot, a step-by-step timeline and the browser’s details. The person reporting writes one sentence; the developer gets everything else.
 2. **A site scanner.** Paste any URL and an automated shopper opens it in real Chrome, walks the shopping flow (search → product → add to cart → cart → checkout button), crawls a few pages, and writes up what’s broken: crashes, React hydration mismatches, failed requests, popups that cover the screen on phones, accessibility problems, slow pages.
 
-**Live demo:** the reporter and a demo shop with planted bugs run on GitHub Pages (link in the repo’s About section). The scanner needs Node and Chrome, so it runs locally (see below).
+**Live demo: [anu7891.github.io/bugcast](https://anu7891.github.io/bugcast/)**. The reporter and a demo shop with planted bugs run there. The scanner needs Node and Chrome, so it runs locally (see below).
 
 ## Try the reporter
 

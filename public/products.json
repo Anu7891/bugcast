@@ -1,0 +1,8 @@
+[
+  { "id": "monstera", "name": "Monstera Deliciosa", "note": "Big leaves, forgiving", "price": 34, "tone": "#3f6b4a", "leaf": "split" },
+  { "id": "pothos", "name": "Golden Pothos", "note": "Trails, low light ok", "price": 18, "tone": "#7a8f3a", "leaf": "heart" },
+  { "id": "pearls", "name": "String of Pearls", "note": "Bright light, little water", "tone": "#6f8f7a", "leaf": "pearls" },
+  { "id": "snake", "name": "Snake Plant", "note": "Nearly unkillable", "price": 26, "tone": "#4d5f3b", "leaf": "blade" },
+  { "id": "calathea", "name": "Calathea Orbifolia", "note": "Likes humidity", "price": 42, "tone": "#5b7a5e", "leaf": "round" },
+  { "id": "fern", "name": "Boston Fern", "note": "Keep the soil damp", "price": 22, "tone": "#557a3c", "leaf": "fern" }
+]

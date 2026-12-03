@@ -1,0 +1,51 @@
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Paper and ink: warm neutrals instead of cold greys. */
+  --color-paper: #f7f4ee;
+  --color-paper-dim: #efe9df;
+  --color-line: #ddd5c7;
+  --color-ink: #1c1a17;
+  --color-ink-soft: #5c564c;
+  --color-ink-faint: #8a8275;
+
+  /* One signal colour, used only for bugs, errors and the main action. */
+  --color-signal: #d4471f;
+  --color-signal-dark: #b53a17;
+  --color-signal-wash: #fbe9e2;
+
+  --color-ok: #2f6b3a;
+  --color-warn: #9a6a00;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-signal-wash);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-signal);
+  outline-offset: 2px;
+}
+
+dialog::backdrop {
+  background: rgb(28 26 23 / 0.45);
+}
